@@ -1,14 +1,13 @@
 Welcome to the Godot_Tohou_Clone wiki!
 
-## Roadmap 
-- Planning
-> - Core game mechanics
-> - UI elements
-> - Future feature ideas
-> - UI mockup?
-> - User stories?
+# Planning
+- Core game mechanics
+- UI elements
+- Future feature ideas
+- UI mockup?
+- User stories?
 
-- Game implementation 
+#Game implementation 
 > - Viewport size and resolution
 > - Player movement and logic
 > - Parallax scrolling background
